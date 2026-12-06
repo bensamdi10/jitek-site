@@ -1,0 +1,146 @@
+{
+  "site": {
+    "name": "Jitek Technology",
+    "legal": "JITEK TECHNOLOGY SARL.AU",
+    "slogan": "Engineering and industrial solutions",
+    "address": "BD Zerktouni et angle rue Ibn Al Moualim N° 4, ETG 2, Appt N° 10, Casablanca",
+    "phone": "0661-740353",
+    "email": "sales@jitektechnology.com",
+    "web": "https://jitektechnology.com/",
+    "seoTitle": "Jitek Technology – Engineering and Industrial Solutions",
+    "seoDesc": "Automatisation, instrumentation, ATEX, dépôts pétroliers, armoires électriques et TGBT à Casablanca."
+  },
+  "hero": {
+    "title": "Engineering and industrial solutions : dépôts pétroliers, automatisation, instrumentation et ATEX",
+    "text": "Jitek Technology conçoit, intègre et maintient vos systèmes industriels, y compris en zones à risque d’explosion (ATEX), de l’étude à la mise en service.",
+    "image": "/img/hero-depot.jpg",
+    "cta1": "Demander un devis",
+    "cta2": "Nos expertises"
+  },
+  "stats": [
+    {
+      "value": "10+",
+      "label": "Années d’expérience"
+    },
+    {
+      "value": "150+",
+      "label": "Projets livrés"
+    },
+    {
+      "value": "30+",
+      "label": "Collaborateurs"
+    },
+    {
+      "value": "24/7",
+      "label": "Support technique"
+    }
+  ],
+  "about": {
+    "title": "Votre partenaire en ingénierie industrielle",
+    "text": "Basée à Casablanca, Jitek Technology accompagne l’industrie et l’énergie : automatisation de process, instrumentation, supervision et installations en zones ATEX.",
+    "slogan": "NOUS APPORTONS DES RÉPONSES."
+  },
+  "servicesTitle": "Nos domaines d’expertise",
+  "services": [
+    {
+      "title": "Dépôts pétroliers",
+      "text": "Automatisation, instrumentation, éclairage et sécurité de sites de stockage d’hydrocarbures.",
+      "image": "/img/depot.jpg",
+      "fit": "cover"
+    },
+    {
+      "title": "Armoires & TGBT",
+      "text": "Conception et fabrication de tableaux généraux basse tension, jeux de barres et protections.",
+      "image": "/img/tgbt.jpg",
+      "fit": "cover"
+    },
+    {
+      "title": "Automatisation & câblage",
+      "text": "Armoires de commande, modules de sécurité, borniers à LED et câblage soigné.",
+      "image": "/img/cable.jpg",
+      "fit": "cover"
+    },
+    {
+      "title": "Études & CAO électrique",
+      "text": "Schémas et implantation 3D des armoires avant fabrication.",
+      "image": "/img/cao.jpg",
+      "fit": "contain"
+    },
+    {
+      "title": "Vidéosurveillance 4G solaire",
+      "text": "Caméras autonomes sur panneau solaire, transmission 4G et supervision centralisée.",
+      "image": "/img/cam.jpg",
+      "fit": "contain"
+    },
+    {
+      "title": "Installation & mise en service",
+      "text": "Coffrets de distribution, raccordements, variateurs et mise en route sur site.",
+      "image": "/img/inst.jpg",
+      "fit": "cover"
+    },
+    {
+      "title": "Instrumentation & ATEX",
+      "text": "Mesure de niveau, pression, température et débit ; installations pour atmosphères explosives, zones classées, conformité.",
+      "image": "/img/atex.svg",
+      "fit": "cover"
+    },
+    {
+      "title": "Supervision SCADA",
+      "text": "Systèmes de supervision et de contrôle-commande, rapports, alarmes et connexion aux outils métiers.",
+      "image": "/img/scada.svg",
+      "fit": "cover"
+    }
+  ],
+  "cta": {
+    "title": "Votre défi, notre réponse.",
+    "text": "Jitek Technology livre des solutions d’ingénierie sur mesure pour l’industrie et l’énergie.",
+    "points": [
+      "Dépôts : automation & sécurité",
+      "Automation & instrumentation",
+      "ATEX : conformité en zones à risque"
+    ]
+  },
+  "references": [
+    {
+      "title": "Fabrication de TGBT",
+      "text": "Jeux de barres cuivre et départs protégés, assemblés en atelier.",
+      "image": "/img/tgbt.jpg",
+      "fit": "cover"
+    },
+    {
+      "title": "Site de stockage pétrolier",
+      "text": "Éclairage et équipements de sécurité autour des bacs.",
+      "image": "/img/depot.jpg",
+      "fit": "cover"
+    },
+    {
+      "title": "Armoire de commande et sécurité",
+      "text": "Câblage, modules de sécurité et mise en service.",
+      "image": "/img/cable.jpg",
+      "fit": "cover"
+    }
+  ],
+  "careers": {
+    "title": "Votre carrière chez Jitek",
+    "text": "Des postes intéressants et durables dans un marché exigeant. Stages, alternance et postes d’ingénieurs et techniciens.",
+    "button": "Postuler par e-mail"
+  },
+  "faq": [
+    {
+      "q": "Qui est Jitek Technology ?",
+      "a": "Une société d’ingénierie basée à Casablanca, spécialisée en automatisation, instrumentation et ATEX."
+    },
+    {
+      "q": "Quels services proposez-vous ?",
+      "a": "Automatisation et instrumentation de dépôts pétroliers, armoires électriques, TGBT, SCADA et solutions ATEX."
+    },
+    {
+      "q": "Où intervenez-vous ?",
+      "a": "Au Maroc et à l’international, selon les projets."
+    },
+    {
+      "q": "Comment obtenir un devis ?",
+      "a": "Utilisez le formulaire de contact ou écrivez-nous directement."
+    }
+  ]
+}

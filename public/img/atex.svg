@@ -1,0 +1,53 @@
+<svg viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Instrumentation et conformité zones ATEX">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#071224"/>
+      <stop offset="1" stop-color="#0E2448"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+
+  <!-- Concentric hazard classification rings -->
+  <circle cx="400" cy="250" r="210" stroke="#4D8DFF" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="400" cy="250" r="152" stroke="#4D8DFF" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="400" cy="250" r="98" stroke="#F5B82E" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 6"/>
+
+  <!-- Crosshair engineering axes -->
+  <line x1="90" y1="250" x2="710" y2="250" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="400" y1="36" x2="400" y2="464" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Central Ex hexagon -->
+  <polygon points="400,162 476,206 476,294 400,338 324,294 324,206" fill="#F5B82E" stroke="#071224" stroke-width="6"/>
+  <polygon points="400,173 466,211 466,289 400,327 334,289 334,211" fill="none" stroke="#071224" stroke-width="3"/>
+  <text x="400" y="274" text-anchor="middle" fill="#071224" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">Ex</text>
+
+  <!-- Instrumentation callouts -->
+  <g stroke="#8BB4FF" stroke-width="1.5">
+    <line x1="250" y1="158" x2="180" y2="112"/>
+    <circle cx="250" cy="158" r="4" fill="#4D8DFF"/>
+    <line x1="550" y1="158" x2="620" y2="112"/>
+    <circle cx="550" cy="158" r="4" fill="#4D8DFF"/>
+    <line x1="250" y1="342" x2="180" y2="388"/>
+    <circle cx="250" cy="342" r="4" fill="#F5B82E"/>
+    <line x1="550" y1="342" x2="620" y2="388"/>
+    <circle cx="550" cy="342" r="4" fill="#4D8DFF"/>
+  </g>
+
+  <g fill="#E2ECFB" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">
+    <text x="72" y="106">Niveau · Pression</text>
+    <text x="72" y="126" fill="#8EA6C8" font-size="12" font-weight="500">Capteurs certifiés Zone 1</text>
+
+    <text x="628" y="106">Débit · Température</text>
+    <text x="628" y="126" fill="#8EA6C8" font-size="12" font-weight="500">Boucles 4-20 mA / HART</text>
+
+    <text x="72" y="384">Sécurité intrinsèque</text>
+    <text x="72" y="404" fill="#8EA6C8" font-size="12" font-weight="500">Barrières Ex ia / Ex d</text>
+
+    <text x="628" y="384">Conformité ATEX</text>
+    <text x="628" y="404" fill="#8EA6C8" font-size="12" font-weight="500">Zones 0 · 1 · 2</text>
+  </g>
+</svg>

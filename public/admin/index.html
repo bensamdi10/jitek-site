@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin – Jitek Technology</title>
+<link rel="stylesheet" href="admin.css?v=2">
+</head><body>
+<div id="login" class="login" hidden>
+  <form id="lf"><img src="/img/logo.png" alt="Jitek"><h1>Espace administrateur</h1>
+  <input id="pw" type="password" placeholder="Mot de passe" autocomplete="current-password" required autofocus>
+  <button>Se connecter</button><p id="le" class="err"></p></form>
+</div>
+<div id="app" hidden>
+  <aside><img src="/img/logo.png" alt="Jitek"><nav id="tabs"></nav>
+    <a href="/" target="_blank">↗ Voir le site</a><button id="lo" class="ghost">Déconnexion</button></aside>
+  <main><div class="top"><h2 id="title"></h2><div><span id="st"></span><button id="save">Enregistrer</button></div></div><div id="view"></div></main>
+</div>
+<script src="admin.js?v=2"></script>
+</body></html>
